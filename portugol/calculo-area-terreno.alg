@@ -1,4 +1,4 @@
-algoritmo "C·lculo da ¡rea do Terreno."
+algoritmo "C√°lculo da √Årea do Terreno."
 
 var
 
@@ -16,6 +16,6 @@ inicio
 
    area <- base * altura
 
-   escreva ("O ", nomeTerreno, " tem ", area:3:2, " de ·rea.")
+   escreva ("O ", nomeTerreno, " tem ", area:3:2, " de √°rea.")
 
 fimalgoritmo
